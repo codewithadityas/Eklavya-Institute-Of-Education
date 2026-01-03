@@ -1,0 +1,63 @@
+.course-details-container {
+    min-height: 100vh;
+    background: linear-gradient(to right, #f8fafc, #eef2ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .course-details-card {
+    background: #ffffff;
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  }
+  
+  .course-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 14px;
+    color: #111827;
+  }
+  
+  .course-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4b5563;
+    margin-bottom: 20px;
+  }
+  
+  .course-meta {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 20px;
+  }
+  
+  .course-price {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #111827;
+  }
+  
+  .course-action-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #2563eb;
+    color: #ffffff;
+    transition: background 0.3s ease;
+  }
+  
+  .course-action-btn:hover {
+    background: #1e40af;
+  }
+  

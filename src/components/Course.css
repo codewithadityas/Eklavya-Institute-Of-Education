@@ -1,0 +1,9 @@
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    max-width:auto; /* 5 cards max if screen wide */
+    margin: 0 auto; /* center container */
+    gap: 80px; /* spacing between cards */
+    padding: 20px;
+  }
+  
